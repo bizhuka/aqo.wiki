@@ -1,5 +1,5 @@
 ### ABAP quick options
-The main purpose of the library is to avoid [magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming)#Unnamed_numerical_constants) and other `"permanent data"` from the code. And give the ability to user to change the `"constants"` in user friendly interface.
+The main purpose of the library is to avoid [magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming)#Unnamed_numerical_constants) and other `"permanent data"` from the code. And give the ability to user to change the `"constants"` in friendly interface.
 
 Accounts by specific mask or texts in generated FI documents or range of BLART in selections are all good examples of options to maintain.
 
