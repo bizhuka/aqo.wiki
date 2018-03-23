@@ -5,7 +5,7 @@ Accounts by specific mask or texts in generated FI documents or range of BLART i
 
 The best way to describe the library,it is something like tr. STVARV but all parameters and select-options are grouped together as in tr. SLG1, with the interface similar to SAP Fiori and displayed directly in SAP GUI via CL_GUI_HTML_VIEWER.
 
-The maintainable data usually stored in a structure (or in class attributes) and can contain data such as:
+The maintainable data usually stored in a program structure (or in class attributes) and can contain data such as:
 * ranges (SELECT-OPTION)
 * parameters (any simple value as dates, time or BUKRS)
 * strings (memo texts)
