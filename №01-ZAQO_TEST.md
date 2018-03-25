@@ -125,7 +125,7 @@ Fields from left to right:
 
 If current system is not development or if press Pencil button, you’ll see the main dialog
 
-![](img/01_main_edi_new.png)
+![](img/01_main_edit_new.png)
 
 ![](img/01_main_edit_old.png)
 
