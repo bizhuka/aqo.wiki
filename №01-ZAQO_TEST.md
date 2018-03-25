@@ -98,20 +98,22 @@ After initialization just call save method
       mo_opt-> save ().
 ```
 And then a window appears
-  
+![](img/01_save.png)
+
 Maybe it’s strange to create options in the code itself. But the dialog will appear only if change structure declarations or edit values in the tr ZAQO_EDIT
 After that programmer can start to edit it
 In the new
- 
- 
+![](img/01_start_diag_new.png)
+
 Or old UI
- 
+![](img/01_start_diag_old.png)
 
 In dev system a user can specify technical info 
  
+![](img/01_main_diag_new.png)
 
+![](img/01_main_diag_old.png)
  
-
 Fields from left to right
 • Parameter / Select-Option / Table / Memo
 • Component name
