@@ -103,9 +103,11 @@ And then a window appears
 Maybe it’s strange to create options in the code itself. But the dialog will appear only if change structure declarations or edit values in the tr ZAQO_EDIT
 After that programmer can start to edit it
 In the new
+
 ![](img/01_start_diag_new.png)
 
 Or old UI
+
 ![](img/01_start_diag_old.png)
 
 In dev system a user can specify technical info 
@@ -114,12 +116,12 @@ In dev system a user can specify technical info
 
 ![](img/01_main_diag_old.png)
  
-Fields from left to right
-• Parameter / Select-Option / Table / Memo
-• Component name
-• Field description
-• Changeability in other systems
-• A reference to TABLE-FIELD for tech info and search helps (I could not get rid of this field) Usually it is filled in most cases automatically. In old UI if you have several BUKRS in 1 option you have to specify unique pair of TABLE-FIELD for each one. (It is FREE SELECTION dialog restriction)
+Fields from left to right:
+* Parameter / Select-Option / Table / Memo
+* Component name
+* Field description
+* Changeability in other systems
+* A reference to TABLE-FIELD for tech info and search helps (I could not get rid of this field) Usually it is filled in most cases automatically. In old UI if you have several BUKRS in 1 option you have to specify unique pair of TABLE-FIELD for each one. (It is FREE SELECTION dialog restriction)
 
 If current system is not development or if press Pencil button, you’ll see the main dialog
 
