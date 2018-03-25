@@ -98,6 +98,7 @@ After initialization just call save method
       mo_opt-> save ().
 ```
 And then a window appears
+
 ![](img/01_save.png)
 
 Maybe it’s strange to create options in the code itself. But the dialog will appear only if change structure declarations or edit values in the tr ZAQO_EDIT
