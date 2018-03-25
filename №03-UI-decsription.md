@@ -2,7 +2,7 @@ I hope navigation and save buttons are obvious. (the last one appear if you chan
 
 ![](img/03_toolbar_new.png)
 
-* The minus button is used to delete selected rows. And is equivalent of standard ALV button
+* №1 The minus button is used to delete selected rows. And is equivalent of standard ALV button
 
 ![](img/03_toolbar_old.png)
 
@@ -16,15 +16,20 @@ or programmatically
 
 ![](img/03_delete_old.png)
 
-* Copy to another mandant
+
+
+* №2 Copy to another mandant
 
 ![](img/03_copy_tol_old.png)
 
-* Put option to a request
 
-* Delete entire options (you also have to specify a request for this action)
+* №3 Put option to a request
 
-* Where used button
+
+* №4 Delete entire options (you also have to specify a request for this action)
+
+
+* №5 Where used button
 
 The last place of the constructor call is saved in the settings. And you can go to it using the `Last call` button
 But if for some reason the call has been moved to another place, unfortunately this method will not work.
