@@ -52,9 +52,11 @@ The public part of ` ZCL_AQO` class
 ![](img/01_public_interface.png)
 
 And after calling constructor we can read all options at once.
+```abap
       "read options
       DATA (lt_empty_field) = mo_opt-> read ().
       CHECK lt_empty_field IS NOT INITIAL.
+```
 The READ method returns those structure fields that have not yet been read correctly (if new fields are added to the structure). That’s why if `READ` method returns something we have to `SAVE` changes to the database.
 If the productive system you can raise exception or show a message
 ```abap
