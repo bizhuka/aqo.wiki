@@ -18,10 +18,12 @@ And because attributes marked as READ-ONLY are not available for changing outsid
 ![](img/02_friend.png)
 
 
-• To avoid creating multiple instances of the class (the options should exist in instance), it is marked as `CREATE PRIVATE` and that’s why a single static get_instance method is created. 
+* To avoid creating multiple instances of the class (the options should exist in instance), it is marked as `CREATE PRIVATE` and that’s why a single static get_instance method is created. 
 
 To access **instance** values, you should use construction like this
+```abap
 ` ZCL_AQO_OPT_EXAMPLE( )=>GET_INSTANCE( )->BUKRS_RANGE` (or use public methods instead)
+```
 
 For reading **static** values you can use CLASS_CONSTRUCTOR without additional methods.
 
