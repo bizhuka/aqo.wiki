@@ -51,4 +51,4 @@ It is advisable to call the setup creation code once in **CONSTRUCTOR** or in **
   ENDTRY.
 ```
 
-After that, the attributes of **ME->*** will contain the data that the developer or consultant could change in one of the [maintenance programs] (en-01-Which transaction-to choose)
+After that, the attributes of **ME->*** will contain the data that the developer or consultant could change in one of the [maintenance programs](en-01-Which transaction-to-choose)

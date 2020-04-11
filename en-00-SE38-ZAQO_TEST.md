@@ -39,7 +39,7 @@ It is advisable to create an option once during **INITIALIZATION** or **START-OF
     ENDTRY.
 ```
 
-After that **ms_opt** will contain the data that the developer or consultant could change in one of the [maintenance programs] (en-01-Which transaction-to choose)
+After that **ms_opt** will contain the data that the developer or consultant could change in one of the [maintenance programs](en-01-Which transaction-to-choose)
 
 ---
 

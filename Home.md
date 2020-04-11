@@ -2,7 +2,7 @@
 |-------------|-------------|
 |[Creating an option in SE38](en-00-SE38-ZAQO_TEST)| [Создание настройки SE38](ru-00-SE38-ZAQO_TEST) |
 |[Creating an option in SE24](en-00-SE24-ZCL_AQO_TESTER)| [Создание настройки SE24](ru-00-SE24-ZCL_AQO_TESTER)  |
-|[Which edit transaction to choose?](en-01-Which-transaction-to choose) | [Какую транзакцию ведения выбрать?](ru-01-Какую-транзакцию-выбрать)  |
+|[Which edit transaction to choose?](en-01-Which-transaction-to-choose) | [Какую транзакцию ведения выбрать?](ru-01-Какую-транзакцию-выбрать)  |
 |[Interface description](en-09-Interface-description)| [Описание интерфейса](ru-09-Описание-интерфейса)  |
 |In process| [Изменение описания полей](ru-08-Изменение-описания-полей)  |
 |In process| [Сложные типы данных](ru-04-Сложные-типы-данных)  |
