@@ -19,7 +19,7 @@ If the mandt is closed for change, you immediately navigate to the options maint
 
 ---
 
-If the mandt is open for change (DEV), the technical settings will be displayed first
+If the mandt is open for change (DEV), the technical options will be displayed first
 
 ![](src/09_ui_desc_05_dev.png)
 

@@ -35,7 +35,7 @@ Cons:
 Transaction based on BSP application. (Available as an add-on https://github.com/bizhuka/aqo_ui5)\
 Launches the default browser (preferably Chrome)
 
-You can send the url settings to the consultant
+You can send the url options to the consultant
 ![](src/01_url_01.png)
 
 #### 3. ZAQO_EDITOR / ZAQO_VIEWER

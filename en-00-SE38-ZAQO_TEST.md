@@ -48,7 +48,7 @@ And after restarting the program, the GOS like menu will be available (only in *
 ![](src/00_se38_menu_dev.png)
 
 
-Which can be hidden through settings
+Which can be hidden through options
 ![](src/00_se38_menu_hide.png)
 
 ---
