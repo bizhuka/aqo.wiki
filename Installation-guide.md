@@ -2,6 +2,13 @@
 Install [abapgit](http://docs.abapgit.org/guide-install.html)
 and follow the links
 
+---
+
+### From 2020
+You have to install [EUI](https://github.com/bizhuka/eui) library first
+
+---
+
 ![](src/guide_explore.png)
 
 ![](src/guide_clone.png)
