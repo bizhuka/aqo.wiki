@@ -11,7 +11,7 @@
 |[Export and import data](en-05-Export-and-import-data)| [Экспорт и импорт данных](ru-05-Экспорт-и-импорт-данных)  |
 |[Extensions](en-03-Extensions)| [Расширения](ru-03-Расширения)  |
 |[Search abap code](en-02-Search-abap-code)| [Поиск кода с настройкой](ru-02-Поиск-кода-с-настройкой)  |
-|[Template storage](en-10-OAOR)| [Хранение шаблонов](ru-10-OAOR.md)  |
+|[Template storage](en-10-OAOR)| [Хранение шаблонов](ru-10-OAOR)  |
 |[Installation guide](Installation-guide)| [Инструкция по установке](Инструкция-по-установке)  |
 
 
