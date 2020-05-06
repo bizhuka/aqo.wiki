@@ -49,7 +49,11 @@ And after restarting the program, the GOS like menu will be available (only in *
 
 
 Which can be hidden through options
-![](src/00_se38_menu_hide.png)
+![image](https://user-images.githubusercontent.com/36256417/81139494-6537dd80-8f7f-11ea-86d8-4449487200e5.png)
+
+If there are several options in 1 program, the menu will be slightly different   
+
+![image](https://user-images.githubusercontent.com/36256417/81139118-12115b00-8f7e-11ea-8160-e46d5be76b11.png)
 
 ---
 

@@ -48,8 +48,13 @@
 ![](src/00_se38_menu_dev.png)
 
 
-КоКоторое можно скрыть посредством настроек
-![](src/00_se38_menu_hide.png)
+Которое можно скрыть посредством настроек
+![image](https://user-images.githubusercontent.com/36256417/81139494-6537dd80-8f7f-11ea-86d8-4449487200e5.png)
+
+Если настроек в одной программе будет несколько, меню будет слегка другим   
+
+![image](https://user-images.githubusercontent.com/36256417/81139118-12115b00-8f7e-11ea-8160-e46d5be76b11.png)
+
 
 ---
 
